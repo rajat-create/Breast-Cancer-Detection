@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# Training artifacts, datasets, and outputs
+checkpoints/
+results/
+/datasets/
+/PyramidPix2pix/datasets/*
+!/PyramidPix2pix/datasets/*.py
+*.pth
+*.pt
+
+# IDE and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
